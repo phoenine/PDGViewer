@@ -4,7 +4,7 @@ import os
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, 'PDG阅读器.html')
+OUT = os.path.join(HERE, 'PDGViewer.html')
 
 with open(os.path.join(HERE, 'pdg-decoder.wasm'), 'rb') as f:
     wasm_b64 = base64.b64encode(f.read()).decode('ascii')

@@ -2,7 +2,7 @@
 
 超星 PDG（00H / 02H）格式的**单文件网页阅读器**，外加一套批量转 PDF 的命令行工具。
 
-阅读器就是 `PDG阅读器.html` 这一个文件（约 68 KB），双击打开即可用：不联网、不安装、无依赖，拷到 U 盘也能跑。
+阅读器就是 `PDGViewer.html` 这一个文件（约 68 KB），双击打开即可用：不联网、不安装、无依赖，拷到 U 盘也能跑。
 
 ![界面](docs/screenshot.png)
 
@@ -22,7 +22,7 @@ PDG 是一页一个文件的扫描件格式，一本几百页的书就是几百�
 
 ## 使用
 
-1. 双击 `PDG阅读器.html`（Chrome / Edge）
+1. 双击 `PDGViewer.html`（Chrome / Edge）
 2. 点「打开书目录」，或直接把整本书的文件夹拖进窗口
 3. 上下滚动读整本
 
@@ -103,7 +103,7 @@ python make_pdf.py .\out-pbm "某本书.pdf"
 
 | 路径 | 说明 |
 |---|---|
-| `PDG阅读器.html` | 成品，单文件阅读器 |
+| `PDGViewer.html` | 成品，单文件阅读器 |
 | `build_html.py` | 打包脚本 |
 | `web/app.js`、`web/style.css` | 阅读器源码 |
 | `pdg-decoder.wasm`、`pdg-decoder.js` | 第三方解码器（见 NOTICE） |
